@@ -19,7 +19,7 @@
 <img align="right" alt="Hacker GIF" width="400" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHB5dDJ5cWE2ZnZ5NzN6YmZ3OGxvZ3U4Ym1rYnF1cWxvNGN5Z3JiZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/077i6AULCXc0FKTj9s/giphy.gif">
 
 ```python
-class CyberSecuritySpecialist:
+class  cybersecurity enthusiast:
     def __init__(self):
         self.name = "Hasitha Dhananjaya"
         self.location = "Sri Lanka 🇱🇰"
