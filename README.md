@@ -23,7 +23,7 @@ class CyberSecuritySpecialist:
     def __init__(self):
         self.name = "Hasitha Dhananjaya"
         self.location = "Sri Lanka 🇱🇰"
-        self.role = "Cybersecurity Specialist"
+        self.role = " cybersecurity enthusiast"
         self.clearance = "Ethical Hacker"
         
         self.specializations = [
@@ -46,9 +46,8 @@ class CyberSecuritySpecialist:
         }
         
         self.certifications_in_progress = [
-            "CEH (Certified Ethical Hacker)",
-            "OSCP (Offensive Security Certified Professional)",
-            "CompTIA Security+"
+            "CEH (Certified Ethical Hacker)"
+            
         ]
         
     def current_mission(self):
